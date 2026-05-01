@@ -22,3 +22,55 @@ This project follows a **Model–View–Controller (MVC)** architectural pattern
 Client  ──►  Controller  ──►  Model  ──►  Database
                 │
                 └──►  JSON Response
+```
+---
+
+## 🛠️ Installation & Setup
+1. Clone the Repository
+```text
+git clone https://github.com/nhat1206/post-blog.git
+cd post-blog
+```
+2. Install Dependencies
+Install the PHP packages via Composer and frontend/tooling dependencies via NPM.
+
+````bash
+composer install
+npm install
+````
+
+3. Environment Configuration
+Open the .env file and update the DB_DATABASE, DB_USERNAME, and DB_PASSWORD fields to match
+
+````text
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=post-blog
+DB_USERNAME=root
+DB_PASSWORD=
+
+````
+
+4. Generate Application Key
+
+````text
+php artisan key:generate
+````
+
+5. Database Migrations
+
+````text
+php artisan migrate
+````
+
+6. Start the Application
+````bash
+php artisan serve
+````
+
+
+🧪 Running Tests
+````bash
+php artisan test
+````
